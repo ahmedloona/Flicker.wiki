@@ -13,3 +13,17 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 * index on `email, unique: true`
+
+### `Photos`
+
+| column_name   | data_type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user_id       | integer   | not null, foreign key, indexed              |
+| caption       | string    |                       |
+| date taken    | datetime  |                       |
+| date uploaded | datetime  |                       |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
+
+* index on `user_id`
