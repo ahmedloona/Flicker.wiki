@@ -1,3 +1,5 @@
+## Tables
+
 ### `Users`
 
 | column_name     | data_type     | details                   |
@@ -68,7 +70,10 @@
 
 ***
 
-### `Joins Table`
+## Joins Tables
+
+
+### `Photos And Albums`
 
 | column_name | data_type | details               |
 |-------------|-----------|-----------------------|
