@@ -1,8 +1,8 @@
 # Table of Contents
-1. Tables
+1. [Tables](#tables)
 2. Joins Tables 
 
-## Tables
+## <a name="tables"></a>Tables
 
 ### `Users`
 
