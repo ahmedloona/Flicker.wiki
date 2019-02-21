@@ -4,4 +4,4 @@ Welcome to the Flicker wiki!
 
 * [Schema](https://github.com/ahmedloona/Flicker/wiki/Schema)
 * [Sample State]
-(https://github.com/ahmedloona/Flicker/wiki/SampleState)
+(https://github.com/ahmedloona/Flicker/wiki/Sample-State)
