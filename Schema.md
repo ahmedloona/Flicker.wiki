@@ -85,3 +85,16 @@
 
 * index on `photo_id`
 * index on `album_id`
+
+### `Photos And Tags`
+
+| column_name | data_type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| photo_id    | integer   | not null              |
+| tag_id      | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* index on `photo_id`
+* index on `tag_id`
