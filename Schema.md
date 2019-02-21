@@ -51,3 +51,14 @@
 | `updated_at`   | datetime  | not null              |
 
 * index on `name, unique:true`
+
+### `Comments`
+
+| column_name | data_type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, foreign key, indexed |
+| `photo_id`    | integer   | not null, foreign key, indexed |
+| `body`        | text      | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
