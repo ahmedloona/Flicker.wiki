@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Tables](#tables)
-2. Joins Tables 
+2. [Joins Tables](#joins-tables) 
 
 ## <a name="tables"></a>Tables
 
@@ -74,7 +74,7 @@
 
 ***
 
-## Joins Tables
+## <a name="joins-tables"></a>Joins Tables
 
 
 ### `Photos And Albums`
