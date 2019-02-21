@@ -27,3 +27,19 @@
 | updated_at    | datetime  | not null              |
 
 * index on `user_id`
+
+### `Albums`
+
+| column_name  | data_type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| user_id      | integer   | not null, foreign key, indexed |
+| name         | string    | not null                       |
+| description  | text      | optional                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+|              |           |                                |
+| create_index | user_id   |                                |
+| create_index | name      | ?                              |
+
+* index on `user_id`
