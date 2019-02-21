@@ -64,7 +64,7 @@
     photoTag: {
       HELP!!
     }
-  },
+  }
 }
 
 
