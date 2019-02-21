@@ -3,4 +3,5 @@ Welcome to the Flicker wiki!
 ## Flicker Design Documents
 
 * [Schema](https://github.com/ahmedloona/Flicker/wiki/Schema)
-* Sample State
+* [Sample State]
+(https://github.com/ahmedloona/Flicker/wiki/SampleState)
