@@ -65,3 +65,18 @@
 
 * index on `user_id`
 * index on `photo_id`
+
+***
+
+### `Joins Table`
+
+| column_name | data_type | details               |
+|-------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `photo_id`    | integer   | not null              |
+| `album_id`    | integer   | not null              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+
+* index on `photo_id`
+* index on `album_id`
