@@ -1,6 +1,6 @@
 Welcome to the Flicker wiki!
 
-##Flicker Design Documents
+## Flicker Design Documents
 ***
 
 * Schema
