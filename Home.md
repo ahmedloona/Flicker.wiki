@@ -2,5 +2,5 @@ Welcome to the Flicker wiki!
 
 ## Flicker Design Documents
 
-* Schema
+* [Schema](https://github.com/ahmedloona/Flicker/wiki/Schema)
 * Sample State
