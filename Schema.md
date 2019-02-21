@@ -1,5 +1,6 @@
 # Table of Contents
-1. [here](## Tables) 
+1. Tables
+2. Joins Tables 
 
 ## Tables
 
