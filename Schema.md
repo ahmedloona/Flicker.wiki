@@ -1,4 +1,4 @@
-| __users__       |               |                           |
+
 |-----------------|---------------|---------------------------|
 | __column_name__ | __data_type__ | __details__               |
 | id              | integer       | not null, primary key     |
