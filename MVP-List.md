@@ -1,7 +1,7 @@
 
 Friskr, a Flickr clone is an online photo management and sharing application. Users can create albums and tag their photos.
 
-1. New account creation, login, and guest/demo login (03/01/2019, 3 days)
+### 1. New account creation, login, and guest/demo login (03/01/2019, 3 days)
 
 * Users can Sign Up, Sign in, Log out
 * Users can use a demo login to try the site
