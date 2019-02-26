@@ -1,4 +1,4 @@
-#### Welcome to the Frisker wiki!
+### Welcome to the Frisker wiki!
 
 ## Flicker Design Documents
 
