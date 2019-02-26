@@ -1,6 +1,7 @@
-### Welcome to the Frisker wiki!
+### Welcome to the friskr wiki!
 
-## Flicker Design Documents
+## Friskr Design Documents
+[friskr live]()
 
 * [Schema](https://github.com/ahmedloona/Flicker/wiki/Schema)
 * [Sample State](https://github.com/ahmedloona/Flicker/wiki/Sample-State)
