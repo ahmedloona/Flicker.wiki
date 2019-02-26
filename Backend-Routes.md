@@ -19,3 +19,11 @@
 * `PATCH /api/photos/:id` Edit some photo
 * `DELETE /api/photos/:id` Delete some photo
 * `GET /api/users/:user_id/photos` Get all photos for some user
+***
+
+### `comments`
+* `POST /api/photos/:photo_id/comments` Nested collection route, all comments for some photo
+* `PATCH /api/comments/:id` Non-nested member route, edit user's comment
+* `DELETE /api/comments/:id` Non-nested member route, delete user's comment
+***
+
