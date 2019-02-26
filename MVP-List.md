@@ -10,7 +10,7 @@ Friskr, a Flickr clone is an online photo management and sharing application. Us
 ### 2. Hosting on Heroku (03/01/2019, 0.5 days)
 
 ### 3. Photos (03/03/2019, 2 days)
-... ### Logged In users can
+   ### Logged In users can
    * Upload a photo 
    * Add uploaded photos to albums
    * Tag an uploaded photo
@@ -19,8 +19,7 @@ Friskr, a Flickr clone is an online photo management and sharing application. Us
    ### All users can
    * View a list of all photos
 
-   
-
+   ### Feature to have
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
