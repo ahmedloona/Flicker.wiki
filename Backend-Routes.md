@@ -5,7 +5,7 @@
 ## API Endpoints
 ***
 ### `users`
-* `GET /api/users` 
+* `GET /api/users`  Current user photos
 * `POST /api/users` Sign Up
 ***
 ### `session`
