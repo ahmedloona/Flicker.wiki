@@ -15,8 +15,9 @@ Friskr, a Flickr clone is an online photo management and sharing application. Us
    * Add uploaded photos to albums
    * Tag an uploaded photo
    * Comment on all photos
+   * Edit caption of uploaded photo
 
-   *All users can*
+   *Users not Logged In can*
    * View a list of all photos
 
    *Photos Feature to have*
@@ -24,17 +25,46 @@ Friskr, a Flickr clone is an online photo management and sharing application. Us
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
 
-### 4. Albums
+### 4. Albums (03/05/2019, 2 days)
+   *Logged In users can*
+   * Create a new album
+   * Add uploaded photos to albums
+   * Remove photos from albums
+   * Update album name and description
+
+   *Users not Logged In can*
+   * NONE
+
+   *Photos Feature to have*
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
 
-### 5. Tags
+
+### 5. Tags (03/08/2019, 3 days)
+   *Logged In users can*
+   * Create new tags
+   * View tags they created
+   * Tag/untag their photos
+
+   *Users not Logged In can*
+   * NONE
+
+   *Photos Feature to have*
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Comments
+### 6. Comments (03/10/2019, 2 days)
+   *Logged In users can*
+   * Add comments to photos
+   * Edit comments
+   * Delete comments
+
+   *Users not Logged In can*
+   * NONE
+
+   *Photos Feature to have*
    * Adequate styling
    * Smooth, bug-free navigation
    * Adequate and appropriate seeds to demonstrate the feature
