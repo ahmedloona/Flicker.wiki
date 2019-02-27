@@ -22,7 +22,7 @@
 ***
 
 ### `tags`
-* Not sure about this .. how does tagging work?
+* 
 ***
 
 ### `comments`
