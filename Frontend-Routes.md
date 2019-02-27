@@ -28,11 +28,11 @@
 
 ### Albums
 * `/users/:userId/albums`
-  `userAlbums`
+   * `userAlbums`
 * `/users/:userId/albums/:albumId`
-  `photosInSpecificUserAlbum`
+   * `photosInSpecificUserAlbum`
 * `/users/:userId/albums/:albumId/edit`
-  `editAlbumForm`
+   * `editAlbumForm`
 
 ### Tags
 
